@@ -1,6 +1,7 @@
 # Fredag
 
 **Lokation:**
+Maersk
 
 **Forberedelse:**
 
