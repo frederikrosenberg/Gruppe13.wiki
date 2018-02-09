@@ -2,15 +2,15 @@
 
 **Lokation:**
 
+**Forberedelse:**
+
+**Dagsorden:**
+
 **Fremmøde:**
 
 *Mødt:*
 
 *Fraværende*
-
-**Forberedelse:**
-
-**Dagsorden:**
 
 **Resume:**
 
