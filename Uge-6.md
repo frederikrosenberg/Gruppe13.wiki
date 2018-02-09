@@ -18,7 +18,7 @@ Alle
 
 **Resume:**
 
-# Agenda for vejledermøde
+# Vejledermøde
 
 **Agenda:**
 
