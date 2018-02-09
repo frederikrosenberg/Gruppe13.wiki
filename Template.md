@@ -2,6 +2,12 @@
 
 **Lokation:**
 
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende*
+
 **Forberedelse:**
 
 **Dagsorden:**
