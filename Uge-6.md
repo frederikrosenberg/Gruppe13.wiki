@@ -7,6 +7,9 @@ Maersk
 
 **Dagsorden:**
 
+* Vejleder aftale
+* Samarbejds aftale
+
 **Fremmøde:**
 
 *Mødt:*
