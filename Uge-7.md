@@ -4,7 +4,7 @@
 
 **Forberedelse:**
 
-* Alle har læst dokumenterne: *
+*Alle har læst dokumenterne:*
 
 * https://docs.google.com/document/d/1JdDi1XLOEnpg5LIuOHJRc0hGj7wtDG3oDZT_Y3bXNJI/edit
 * https://docs.google.com/document/d/1AJYdiit9IsCetQyacnTDQ1JqtrzXfh-oPbsRsP1L8Bw/edit#
