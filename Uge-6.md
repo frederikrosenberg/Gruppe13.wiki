@@ -18,6 +18,8 @@ Alle
 
 **Resume:**
 
+Der er blevet startet på vejleder aftale og lavet samarbejds aftale
+
 # Vejledermøde
 
 **Agenda:**
