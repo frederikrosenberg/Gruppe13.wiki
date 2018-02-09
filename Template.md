@@ -10,7 +10,7 @@
 
 *Mødt:*
 
-*Fraværende*
+*Fraværende:*
 
 **Resume:**
 
