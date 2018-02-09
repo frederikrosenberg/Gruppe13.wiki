@@ -7,13 +7,3 @@
 **Dagsorden:**
 
 **Resume:**
-
-# Fredag
-
-**Lokation:**
-
-**Forberedelse:**
-
-**Dagsorden:**
-
-**Resume:**
