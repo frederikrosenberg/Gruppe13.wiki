@@ -10,8 +10,8 @@ Maersk
 **Fremmøde:**
 
 *Mødt:*
+Alle
 
-*Fraværende:*
 
 **Resume:**
 
