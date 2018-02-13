@@ -1,4 +1,4 @@
-# Mandag
+# Tirsdag
 
 **Lokation:**
 
@@ -20,23 +20,7 @@
 
 *Mødt:*
 
-*Fraværende:*
-
-**Resume:**
-
-# Tirsdag
-
-**Lokation:**
-
-**Forberedelse:**
-
-**Dagsorden:**
-
-**Fremmøde:**
-
-*Mødt:*
-
-*Fraværende:*
+Alle
 
 **Resume:**
 
