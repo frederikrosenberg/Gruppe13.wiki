@@ -16,6 +16,10 @@
 
 **Dagsorden:**
 
+* Skrevet til vejleder
+* Start på research
+* Start på afgrænsning
+
 **Fremmøde:**
 
 *Mødt:*
