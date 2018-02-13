@@ -17,14 +17,15 @@
 **Dagsorden:**
 
 * Skrevet til vejleder
-* Start på research
-* Start på afgrænsning
+* Start på projektforslag
 
 **Fremmøde:**
 
 *Mødt:* Alle
 
 **Resume:**
+
+Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 
 # Onsdag
 
