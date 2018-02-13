@@ -66,5 +66,6 @@ Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 (Midlertidig)
 * Gennemgang af foreløbigt projektforslag 
 * Link til samarbejdsaftale samt vejlederaftale (Ikke færdig endnu)
+* Hvor findes fagbeskrivelsen for SI2-ORG?
 
 **Resume:**
