@@ -22,9 +22,7 @@
 
 **Fremmøde:**
 
-*Mødt:*
-
-Alle
+*Mødt:* Alle
 
 **Resume:**
 
