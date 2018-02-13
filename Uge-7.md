@@ -62,4 +62,8 @@
 
 **Agenda:**
 
+(Midlertidig)
+* Gennemgang af foreløbigt projektforslag 
+* Link til samarbejdsaftale samt vejlederaftale (Ikke færdig endnu)
+
 **Resume:**
