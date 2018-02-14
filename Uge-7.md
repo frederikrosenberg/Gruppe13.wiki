@@ -30,16 +30,22 @@ Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 # Onsdag
 
 **Lokation:**
+* Midlertidigt gruppelokale
 
 **Forberedelse:**
+* Tænke over projektforslag
 
 **Dagsorden:**
+* Uddybe projektforslag og redigering af det eksisterende
 
 **Fremmøde:**
+* Alle
 
 *Mødt:*
+* Frederik, Kasper, Lars, Andreas og Mikkel
 
 *Fraværende:*
+* Sebastian (Grundet afhentning af nøgle til ny lejlighed - Aftalt med gruppen)
 
 **Resume:**
 
