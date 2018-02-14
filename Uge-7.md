@@ -73,4 +73,5 @@ Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 * Link til samarbejdsaftale samt vejlederaftale (Ikke færdig endnu)
 * Hvor findes fagbeskrivelsen for SI2-ORG?
 * Slack
+
 **Resume:**
