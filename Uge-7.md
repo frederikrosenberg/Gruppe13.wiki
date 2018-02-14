@@ -47,20 +47,28 @@ Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 * Sebastian (Grundet afhentning af nøgle til ny lejlighed - Aftalt med gruppen)
 
 **Resume:**
+Der er blevet arbejdet videre med det foreløbige projektforslag, og udarbejdet et udkast til gennemgang. 
 
 # Fredag
 
 **Lokation:**
+* TEK-27-508-3
+* Gruppelokale
 
 **Forberedelse:**
+* Læse projektforslag
 
 **Dagsorden:**
+* Gennemgang af projektforslag
+* Redigering af eventuelle rettelser fra vejledermøde
+* Påbegyndt arbejde til det endelige projektforslag
 
 **Fremmøde:**
 
 *Mødt:*
 
 *Fraværende:*
+* Lars (Efter aftale med gruppen)
 
 **Resume:**
 
