@@ -73,5 +73,6 @@ Der er blevet arbejdet på projektforslaget, og skrevet til vejleder.
 * Link til samarbejdsaftale samt vejlederaftale (Ikke færdig endnu)
 * Hvor findes fagbeskrivelsen for SI2-ORG?
 * Slack
+* Link til tidsplan: https://docs.google.com/spreadsheets/d/1K42FUoN8lIuQJd2yTQYJMNggToqBMTFHCGD8awbChBM/edit?usp=sharing
 
 **Resume:**
