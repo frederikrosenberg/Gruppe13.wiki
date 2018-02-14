@@ -76,10 +76,10 @@ Der er blevet arbejdet videre med det foreløbige projektforslag, og udarbejdet 
 
 **Agenda:**
 
-* Gennemgang af foreløbigt projektforslag [Link](https://drive.google.com/file/d/1D51B1DvvX4kv3hwdapOmqlzEOLZWug9k/view?usp=sharing)
+* Gennemgang af foreløbigt projektforslag [Link](https://drive.google.com/file/d/1q9TjSuAu3-iMzenyiPKGbZXQYhOnlO3M/view?usp=sharing)
 * Link til samarbejdsaftale samt vejlederaftale (Ikke færdig endnu)
 * Hvor findes fagbeskrivelsen for SI2-ORG?
-* Slack
+* Slack (Ingen af os på kan komme ind)
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1K42FUoN8lIuQJd2yTQYJMNggToqBMTFHCGD8awbChBM/edit?usp=sharing)
 
 **Resume:**
