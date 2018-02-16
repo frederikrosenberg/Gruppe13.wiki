@@ -82,3 +82,14 @@ Der er blevet arbejdet videre med det foreløbige projektforslag, og udarbejdet 
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1K42FUoN8lIuQJd2yTQYJMNggToqBMTFHCGD8awbChBM/edit?usp=sharing)
 
 **Resume:**
+* Gennemgang af foreløbigt projektforslag [Link](https://drive.google.com/file/d/1q9TjSuAu3-iMzenyiPKGbZXQYhOnlO3M/view?usp=sharing)
+Der blev under mødet diskuteret forbedringer om projektforslag. Det ledte til adskillige ændringer.
+
+* Hvor findes fagbeskrivelsen for SI2-ORG?
+Blev fundet.
+
+* Slack (Ingen af os på kan komme ind)
+Slack bruges ikke alligevel da der er så få beskeder i mellem vejleder og gruppe.
+
+* [Tidsplan](https://docs.google.com/spreadsheets/d/1K42FUoN8lIuQJd2yTQYJMNggToqBMTFHCGD8awbChBM/edit?usp=sharing)
+Udover den detaljerede tidsplan laves en overordnet milepælsplan med deadlines / tidspunkter. 
