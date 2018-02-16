@@ -4,6 +4,8 @@
 
 **Forberedelse:**
 
+* Tænke over vision
+
 **Dagsorden:**
 
 **Fremmøde:**
