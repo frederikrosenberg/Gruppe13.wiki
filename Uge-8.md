@@ -8,6 +8,10 @@
 
 **Dagsorden:**
 
+* Milepælsplan
+* Formulering af formål og mål
+
+
 **Fremmøde:**
 
 *Mødt:*
@@ -17,7 +21,7 @@
 **Resume:**
 
 
-# Tirsdag
+# Onsdag
 
 **Lokation:**
 
