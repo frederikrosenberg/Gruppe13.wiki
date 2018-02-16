@@ -93,3 +93,5 @@ Slack bruges ikke alligevel da der er så få beskeder i mellem vejleder og grup
 
 * [Tidsplan](https://docs.google.com/spreadsheets/d/1K42FUoN8lIuQJd2yTQYJMNggToqBMTFHCGD8awbChBM/edit?usp=sharing)
 Udover den detaljerede tidsplan laves en overordnet milepælsplan med deadlines / tidspunkter. 
+
+Vi snakkede under mødet om problem stilling og problem formulering, herunder forskellen på de to. Vi kom frem til at problemformuleringen ikke var stor nok, der skulle hertil implementeres noget om sikkerhed og forenkling. Visionen for projektet skal udpensles mere. Der skal fortælles mere om hvordan god kvalitet manifesterer sig. Tidsplanen blev diskuteret, hertil skal laves en milepæls plan. Se [ProjektRammeplan](https://docs.google.com/document/d/1ckwwShOKKYt4x4Gjb79D4-_sQ_OgBtVosRksFBAnGTw/edit#). Endeligt blev diskuteret tilføjelser til forventet tidsforbrug og forventninger til gruppen. Brandslukning ble diskuteret og skrevet ind i projektforslaget. Forventninger om referat blev diskuteret og besluttet at referatet skrives samme dag. Udover dette skal gruppen være forberedt til møderne, også fagligt, samt at gruppen når det er muligt booker møde i pavillonen. 
