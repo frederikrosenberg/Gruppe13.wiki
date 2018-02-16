@@ -86,7 +86,7 @@ Der er blevet arbejdet videre med det foreløbige projektforslag, og udarbejdet 
 Der blev under mødet diskuteret forbedringer om projektforslag. Det ledte til adskillige ændringer.
 
 * Hvor findes fagbeskrivelsen for SI2-ORG?
-**Blev fundet.
+** Blev fundet.
 
 * Slack (Ingen af os på kan komme ind)
 Slack bruges ikke alligevel da der er så få beskeder i mellem vejleder og gruppe.
