@@ -66,11 +66,15 @@ Der er blevet arbejdet videre med det foreløbige projektforslag, og udarbejdet 
 **Fremmøde:**
 
 *Mødt:*
+* Sebastian, Kasper, Frederik, Andreas og Mikkel
 
 *Fraværende:*
 * Lars (Efter aftale med gruppen)
 
 **Resume:**
+* Vejledermøde blev afholdt, hvor foreløbigt projektforslag blev præsenteret
+* Lone kom med konstruktiv feedback
+* Rettelser blev lavet, og der blev lavet udvidelser på de omtalte punkter fra mødet 
 
 # Vejledermøde
 
