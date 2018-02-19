@@ -1,6 +1,7 @@
 # Mandag
 
 **Lokation:**
+* Gruppelokale
 
 **Forberedelse:**
 
@@ -15,19 +16,26 @@
 **Fremmøde:**
 
 *Mødt:*
+* Andreas, Frederik, Sebastian, Kasper og Mikkel
 
 *Fraværende:*
+* Lars
 
 **Resume:**
-
+* Gennemgået punkter som manglede formulering. 
 
 # Onsdag
 
 **Lokation:**
+* Gruppelokale 
 
 **Forberedelse:**
+* Tænke over spørgsmål til EG Team Online
+* Læse projektforslag igennem
 
 **Dagsorden:**
+* Lave spørgsmål til virksomhedsmøde
+* Lave eventuelle rettelser i projektforslaget 
 
 **Fremmøde:**
 
