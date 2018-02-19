@@ -66,5 +66,6 @@
 # Vejledermøde
 
 **Agenda:**
+* Gennemgang af projektforslag
 
 **Resume:**
