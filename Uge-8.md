@@ -19,7 +19,7 @@
 * Andreas, Frederik, Sebastian, Kasper og Mikkel
 
 *Fraværende:*
-* Lars
+* Lars (Var til køretime pga. kørekort)
 
 **Resume:**
 * Gennemgået punkter som manglede formulering. 
