@@ -40,6 +40,7 @@
 **Fremmøde:**
 
 *Mødt:*
+* Frederik, Sebastian, Andreas, Kasper, Lars og Mikkel
 
 *Fraværende:*
 
