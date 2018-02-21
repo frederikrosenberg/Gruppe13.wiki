@@ -45,6 +45,7 @@
 *Fraværende:*
 
 **Resume:**
+* Gennemgået projektforslag, og startet på udarbejdelse af businesscase.
 
 
 # Fredag
