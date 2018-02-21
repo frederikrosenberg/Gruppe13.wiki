@@ -66,6 +66,9 @@
 # Vejledermøde
 
 **Agenda:**
-* Gennemgang af projektforslag
+* Gennemgang af endeligt [projektforslag](https://drive.google.com/file/d/14qUGeArWcyuIA5sz7bwLI6hDSmSK9Ofe/view) (Eventuelt snakke rettelser igennem)
+* Indskrænkning af spørgsmål - Hvad er gode og dårlige spørgsmål?
+* Start på businesscase - På opfordring fra Organisation og ledelse
+* [Link til businesscase](https://drive.google.com/open?id=1CnjpfNV_38oIXFD1_QaH9l7bkJGihJFa)
 
 **Resume:**
