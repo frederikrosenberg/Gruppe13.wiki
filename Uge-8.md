@@ -83,27 +83,27 @@
 
 Til dette møde blev rettelser til projektforslaget diskuteret.
 
-*Lidt formatering af forsiden til casen.
+* Lidt formatering af forsiden til casen.
 
-*Introduktionen skal resumere casen, ikke problemstillingen.
+* Introduktionen skal resumere casen, ikke problemstillingen.
 
-*tekstens afsnitsinddeling skal forbedres.
+* tekstens afsnitsinddeling skal forbedres.
 
-*Spørgsmålene i problemstillingen skal samles til et spørgsmål, evt. med underspørgsmål.
+* Spørgsmålene i problemstillingen skal samles til et spørgsmål, evt. med underspørgsmål.
 
-*Formålet er en gentagelse af problemstillingen.
+* Formålet er en gentagelse af problemstillingen.
 
-*Målet skal være mere i stil med sin første udgave.
+* Målet skal være mere i stil med sin første udgave.
 
-*Deadline for de forskellige afleveringer kan findes under assignments, eller under my Grades.
+* Deadline for de forskellige afleveringer kan findes under assignments, eller under my Grades.
 
 
 
 Spørgsmålssessionen med EG team online diskuteret. 
 
-*Spørgsmålssessionen skal nu foregå på skrift, og spørgsmålene skal forberedes i forummet.
+* Spørgsmålssessionen skal nu foregå på skrift, og spørgsmålene skal forberedes i forummet.
 
-*spørgsmål skal omhandle kravsspecifikation, business case og prioritering af krav.
+* spørgsmål skal omhandle kravsspecifikation, business case og prioritering af krav.
 
 Til sidst skal det  bemærkes at der ikke vil være møde næste uge.
 
