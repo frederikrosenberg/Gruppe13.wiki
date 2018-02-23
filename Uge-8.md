@@ -51,16 +51,22 @@
 # Fredag
 
 **Lokation:**
+* Gruppelokale
 
 **Forberedelse:**
+* Intet nævneværdigt
 
 **Dagsorden:**
+* Vejledermøde 
+* Lave eventuelle rettelser i projektforslag 
 
 **Fremmøde:**
 
 *Mødt:*
+* Lars, Andreas, Frederik, Kasper, Sebastian og Mikkel
 
 *Fraværende:*
+* Ingen
 
 **Resume:**
 
