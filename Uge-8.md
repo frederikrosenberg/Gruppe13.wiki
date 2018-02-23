@@ -87,7 +87,7 @@ Til dette møde blev rettelser til projektforslaget diskuteret.
 
 * Introduktionen skal resumere casen, ikke problemstillingen.
 
-* tekstens afsnitsinddeling skal forbedres.
+* Tekstens afsnitsinddeling skal forbedres.
 
 * Spørgsmålene i problemstillingen skal samles til et spørgsmål, evt. med underspørgsmål.
 
@@ -103,7 +103,7 @@ Spørgsmålssessionen med EG team online diskuteret.
 
 * Spørgsmålssessionen skal nu foregå på skrift, og spørgsmålene skal forberedes i forummet.
 
-* spørgsmål skal omhandle kravsspecifikation, business case og prioritering af krav.
+* Spørgsmål skal omhandle kravsspecifikation, business case og prioritering af krav.
 
 Til sidst skal det  bemærkes at der ikke vil være møde næste uge.
 
