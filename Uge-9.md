@@ -31,3 +31,19 @@
 
 **Resume:**
 
+# Fredag
+
+**Lokation:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
