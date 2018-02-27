@@ -69,7 +69,7 @@
 * Ingen
 
 **Resume:**
-
+* Færdiggjort projektforslag
 
 # Vejledermøde
 
