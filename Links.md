@@ -6,5 +6,5 @@ Links:
 * [Dahl m.fl. (2016) kapitel 1](https://drive.google.com/file/d/1UHdzJPAgIXrJvjBtaBCIEt6RyD5TzY_6/view)
 * [Olsen m.fl. (2015) kapitel 1](https://drive.google.com/file/d/1DRfoJy5a9uJasSZHF9sBqPQiR4t_zI16/view)
 * [DSMI](https://www.sdu.dk/-/media/files/om_sdu/fakulteterne/teknik/politik+og+strategi/dsmi+23+februar+2015.pdf)
-* [Voksenudredningsmetoden] (https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
+* [Voksenudredningsmetoden](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
 
