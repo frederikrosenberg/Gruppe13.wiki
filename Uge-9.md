@@ -46,16 +46,17 @@
 # Fredag
 
 **Lokation:**
+Hjemme over discord
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Online diskussion
 
 **Fremmøde:**
 
-*Mødt:*
-
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
+* Der blevet spørgsmål til EG Team Online via online diskussion
 
