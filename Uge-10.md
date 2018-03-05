@@ -18,6 +18,7 @@
 * Lavet SWOT
 * Rettede PESTEL
 * Rettede i forces
+* Afleveret SWOT, PESTEL & Forces til OL
 
 # Onsdag
 
