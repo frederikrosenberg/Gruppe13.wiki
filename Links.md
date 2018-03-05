@@ -7,4 +7,4 @@ Links:
 * [Olsen m.fl. (2015) kapitel 1](https://drive.google.com/file/d/1DRfoJy5a9uJasSZHF9sBqPQiR4t_zI16/view)
 * [DSMI](https://www.sdu.dk/-/media/files/om_sdu/fakulteterne/teknik/politik+og+strategi/dsmi+23+februar+2015.pdf)
 * [Voksenudredningsmetoden](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
-
+* http://forretningsmodellen.dk/2012/10/business-model-canvas-og-alexander-osterwalde/
