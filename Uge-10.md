@@ -7,13 +7,16 @@
 **Dagsorden:**
 * SWOT
 * PESTEL
-* 5 Forces
+* 5 forces
 
 **Fremmøde:**
 
 *Mødt:* Alle
 
 **Resume:**
+* Lavet SWOT
+* Rettede PESTEL
+* Rettede i forces
 
 # Onsdag
 
