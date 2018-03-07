@@ -22,19 +22,26 @@
 
 # Onsdag
 
-**Lokation:**
+**Lokation:** Ø4-615B-2
 
 **Forberedelse:**
 
 **Dagsorden:**
 
+* Lave use cases
+* Skrive på inceptionsdokumentet
+* Aftale møde
+
 **Fremmøde:**
 
-*Mødt:*
-
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
+
+* Lavet use cases
+* Skrevet på inceptionsdokumentet
+* Aftalt møde med vejleder
+
 
 # Fredag
 
