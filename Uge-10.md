@@ -56,6 +56,12 @@
 
 # Vejledermøde
 
+**Lokale:** Ø4-615B-2
+
 **Agenda:**
+
+* Forklare indskrænkning (Det som blev forklaret da gruppen var nede og snakke med dig).
+* Use cases [link](https://drive.google.com/open?id=18D4YknkBjeuXyOsnZrBVSzwcRXjDleqr)
+* Business case [link](https://drive.google.com/open?id=1jKDfuN5Ip-RpIFBvb5H5tNZIth1z2zCM)
 
 **Resume:**
