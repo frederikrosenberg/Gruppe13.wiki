@@ -5,15 +5,17 @@
 **Forberedelse:**
 
 **Dagsorden:**
+* Færdiggør business case
+* Arbejde på use cases
 
 **Fremmøde:**
 
-*Mødt:*
-*Alle*
-*Fraværende:*
-*Ingen*
+*Mødt:* Alle
+
 **Resume:**
-*Færdiggjorde businesscase*
+* Færdiggjorde businesscase
+* Arbejdet på use cases
+
 # Tirsdag
 
 **Lokation:**
