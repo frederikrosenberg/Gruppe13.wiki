@@ -9,11 +9,11 @@
 **Fremmøde:**
 
 *Mødt:*
-Alle
+*Alle
 *Fraværende:*
-Ingen
+*Ingen
 **Resume:**
-Færdiggjorde businesscase
+*Færdiggjorde businesscase
 # Tirsdag
 
 **Lokation:**
