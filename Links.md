@@ -9,3 +9,4 @@ Links:
 * [Voksenudredningsmetoden](https://socialstyrelsen.dk/filer/tvaergaende/sagsbehandling-og-organisering/link-metodehandbog-vum-1.pdf)
 * [Osterwalder](http://forretningsmodellen.dk/2012/10/business-model-canvas-og-alexander-osterwalde/)
 * [Checkliste til Inceptionsdokumentet](https://docs.google.com/document/d/1ktLSuOYURHfrKI2HGcxCbIzczi4zFDvLD30BDxY41vk/edit#)
+* [Inceptionsdokumenet forslag](https://docs.google.com/document/d/1eg9Y-hHAkmerF15Q8-I_J0NGPRPIKhZnq5iYmSX9fyI/edit#)
