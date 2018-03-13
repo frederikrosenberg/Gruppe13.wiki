@@ -18,19 +18,22 @@
 
 # Tirsdag
 
-**Lokation:**
+**Lokation:** Ø5-616B-2
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Blive færdig med use cases
+* Lave kravspecifikation
 
 **Fremmøde:**
 
-*Mødt:*
-
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
+* Blev færdig use cases
+* Startede på kravspecifikationen: konspekt kategori liste og projektordbog
+
 
 # Onsdag
 
