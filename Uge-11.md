@@ -77,9 +77,10 @@
 
 **Agenda:**
 * Status
-* Domæne model: 
-* Businesscase: 
+* Domæne model: Side 7-9 i dokumentet
+* Businesscase
 * Hvad skal vi til næste gang? 
 
+Link to dokument: [link](https://drive.google.com/open?id=1kM1YmOdsdiRDSkGL6FMd2Rc-qeqKfqVZ)
 
 **Resume:**
