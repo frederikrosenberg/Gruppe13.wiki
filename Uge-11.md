@@ -76,5 +76,10 @@
 # Vejledermøde
 
 **Agenda:**
+* Status
+* Domæne model: 
+* Businesscase: 
+* Hvad skal vi til næste gang? 
+
 
 **Resume:**
