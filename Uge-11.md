@@ -37,17 +37,18 @@
 
 # Onsdag
 
-**Lokation:**
+**Lokation:** Ø4-615B-2
 
-**Forberedelse:**
+**Forberedelse:** 
 
 **Dagsorden:**
+* Business case
+* Domænemodel
+* Inceptionsdokument
 
-**Fremmøde:**
+**Fremmøde:** 
 
 *Mødt:*
-
-*Fraværende:*
 
 **Resume:**
 
