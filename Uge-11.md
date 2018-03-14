@@ -49,10 +49,19 @@
 **Fremmøde:** 
 
 *Mødt:*
+* Frederik
+* Mikkel
+* Andreas
+* Kasper
+* Sebastian 
+
+*Fraværende:*
+* Lars
 
 **Resume:**
-
-
+* Business case blev færdig
+* Domæne model 
+* Startet på krav
 
 # Fredag
 
