@@ -82,9 +82,11 @@
 *Mødt:* Alle
 
 **Resume:**
-
-
-
+* Skrev afsnit of Elaboration
+* Tilføjede krav
+* Tilføjede introduktion of konklusion
+* Beskrev domænemodellen
+* Tilføjede logbog 
 
 # Vejledermøde
 
