@@ -66,15 +66,20 @@
 # Fredag
 
 **Lokation:**
-
+* Discord
 **Forberedelse:**
 
 **Dagsorden:**
-
+* Metode i Elaborationsfasen
+* Beskriv brug af UP og scrum
+* Beskriv domænemodellen
+* Lav flere krav
+* Introduktion
+* konklusion
 **Fremmøde:**
 
 *Mødt:*
-
+Alle
 *Fraværende:*
 
 **Resume:**
