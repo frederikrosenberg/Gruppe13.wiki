@@ -87,7 +87,6 @@
 * Tilføjede introduktion og konklusion
 * Beskrev domænemodellen
 * Tilføjede logbog
-* Afleverede inceptionsdokumentet
 
 # Vejledermøde
 
