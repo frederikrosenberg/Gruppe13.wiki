@@ -67,6 +67,7 @@
 
 **Lokation:**
 * Discord
+
 **Forberedelse:**
 
 **Dagsorden:**
@@ -76,11 +77,10 @@
 * Lav flere krav
 * Introduktion
 * konklusion
+
 **Fremmøde:**
 
-*Mødt:*
-Alle
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
 
