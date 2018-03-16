@@ -82,11 +82,12 @@
 *Mødt:* Alle
 
 **Resume:**
-* Skrev afsnit of Elaboration
-* Tilføjede krav
-* Tilføjede introduktion of konklusion
-* Beskrev domænemodellen
-* Tilføjede logbog 
+* Tilføjede elaborationsafsnit til inceptionsdokumentet
+* Tilføjede krav til inceptionsdokumentet
+* Tilføjede introduktion of konklusion til inceptionsdokumentet
+* Beskrev domænemodellen i inceptionsdokumentet
+* Tilføjede logbog  til inceptionsdokumentet
+* Afleverede inceptionsdokumentet
 
 # Vejledermøde
 
