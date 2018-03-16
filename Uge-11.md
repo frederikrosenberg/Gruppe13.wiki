@@ -82,11 +82,11 @@
 *Mødt:* Alle
 
 **Resume:**
-* Tilføjede elaborationsafsnit til inceptionsdokumentet
-* Tilføjede krav til inceptionsdokumentet
-* Tilføjede introduktion of konklusion til inceptionsdokumentet
-* Beskrev domænemodellen i inceptionsdokumentet
-* Tilføjede logbog  til inceptionsdokumentet
+* Tilføjede elaborationsafsnit
+* Tilføjede krav
+* Tilføjede introduktion og konklusion
+* Beskrev domænemodellen
+* Tilføjede logbog
 * Afleverede inceptionsdokumentet
 
 # Vejledermøde
@@ -100,3 +100,4 @@
 Link to dokument: [link](https://drive.google.com/open?id=1kM1YmOdsdiRDSkGL6FMd2Rc-qeqKfqVZ)
 
 **Resume:**
+* Ikke afholdt
