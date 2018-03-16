@@ -65,8 +65,7 @@
 
 # Fredag
 
-**Lokation:**
-* Discord
+**Lokation:** Discord
 
 **Forberedelse:**
 
