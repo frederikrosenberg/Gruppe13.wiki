@@ -22,7 +22,7 @@ Fået rettet det er blev pointeret ud til review mødet.
 
 **Forberedelse:**
 
-* Læse dokumentet igennem
+* Læse inceptionsdokumentet igennem.
 
 **Dagsorden:**
 
