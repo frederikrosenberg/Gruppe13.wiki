@@ -16,6 +16,25 @@ Alle
 **Resume:**
 Fået rettet det er blev pointeret ud til review mødet.
 
+# Onsdag
+
+**Lokation:**
+
+**Forberedelse:**
+
+* Læse dokumentet igennem
+
+**Dagsorden:**
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
+
 # Fredag
 
 **Lokation:**
