@@ -6,7 +6,7 @@ Discord
 **Forberedelse:**
 
 **Dagsorden:**
-* Rette Inceptionsdokument
+* Rette Inceptionsdokumentet.
 
 **Fremmøde:**
 
