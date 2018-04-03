@@ -3,6 +3,8 @@
 **Lokation:**
 Discord
 
+**Forberedelse:**
+
 **Dagsorden:**
 * Rette Inceptionsdokument
 
