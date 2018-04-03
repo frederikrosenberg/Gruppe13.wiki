@@ -7,6 +7,7 @@ Discord
 * Rette Inceptionsdokument
 
 **Fremmøde:**
+
 *Mødt:*
 Alle
 
