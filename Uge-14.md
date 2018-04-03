@@ -1,18 +1,17 @@
 # Tirsdag
 
 **Lokation:**
-
-**Forberedelse:**
+Discord
 
 **Dagsorden:**
+* Rette Inceptionsdokument
 
 **Fremmøde:**
-
 *Mødt:*
-
-*Fraværende:*
+Alle
 
 **Resume:**
+Fået rettet det er blev pointeret ud til review mødet.
 
 # Fredag
 
