@@ -38,19 +38,25 @@ Fået rettet det er blev pointeret ud til review mødet.
 # Fredag
 
 **Lokation:**
+Ø4-615a-2
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Tjekke om inceptions dokumentet er færdigt
+* Aflevere inceptions dokument.
 
 **Fremmøde:**
 
 *Mødt:*
+Mikkel, Kasper, Andreas, Frederik & Lars
 
 *Fraværende:*
+Sebastian
 
 **Resume:**
-
+Fået skrevet det sidste til Scrum afsnittet.
+Afleveret inceptionsdokument.
 
 
 # Vejledermøde
