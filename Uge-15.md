@@ -5,6 +5,7 @@
 **Forberedelse:**
 
 **Dagsorden:**
+* Sæt Scrum op
 
 **Fremmøde:**
 
