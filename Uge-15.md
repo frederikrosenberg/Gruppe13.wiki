@@ -1,6 +1,6 @@
 # Mandag
 
-**Lokation:** Lokale på UNI
+**Lokation:** Ø4-615A-2
 
 **Forberedelse:**
 
@@ -9,11 +9,13 @@
 
 **Fremmøde:**
 
-*Mødt:*
+*Mødt:* Alle
 
-*Fraværende:*
-
-**Resume:**
+**Resume:** 
+* Product Backlog
+* Sprintplanlægning
+* Sendt sprintplanlægning til Lone til review
+* Skrevet Scrumbuts
 
 # Onsdag
 
