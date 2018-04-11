@@ -10,3 +10,4 @@ Links:
 * [Osterwalder](http://forretningsmodellen.dk/2012/10/business-model-canvas-og-alexander-osterwalde/)
 * [Checkliste til Inceptionsdokumentet](https://docs.google.com/document/d/1ktLSuOYURHfrKI2HGcxCbIzczi4zFDvLD30BDxY41vk/edit#)
 * [Inceptionsdokumenet forslag](https://docs.google.com/document/d/1eg9Y-hHAkmerF15Q8-I_J0NGPRPIKhZnq5iYmSX9fyI/edit#)
+*[Persondataforordningen](https://digital.di.dk/SiteCollectionDocuments/Vejledninger/Persondataforordningen/Vejledning%20om%20persondataforordningen%20med%20bilag.pdf)
