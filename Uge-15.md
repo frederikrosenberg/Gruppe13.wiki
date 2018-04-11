@@ -19,17 +19,17 @@
 
 # Onsdag
 
-**Lokation:** Discord
+**Lokation:** Ø4-616A-2
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Ændre sprintplan
+* Starte på nogle punkter i sprintet
 
 **Fremmøde:**
 
-*Mødt:*
-
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
 
@@ -48,4 +48,7 @@
 *Fraværende:*
 
 **Resume:**
+* Opdateret sprintplan
+* Startet på nogle krav i sprintet.
+* Reviewet og rettet hinandens arbejde
 
