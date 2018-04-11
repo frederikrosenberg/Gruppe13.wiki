@@ -32,6 +32,9 @@
 *Mødt:* Alle
 
 **Resume:**
+* Opdateret sprintplan
+* Startet på nogle krav i sprintet.
+* Reviewet og rettet hinandens arbejde
 
 # Fredag
 
@@ -48,7 +51,4 @@
 *Fraværende:*
 
 **Resume:**
-* Opdateret sprintplan
-* Startet på nogle krav i sprintet.
-* Reviewet og rettet hinandens arbejde
 
