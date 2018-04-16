@@ -1,12 +1,15 @@
 # Mandag
 
 **Lokation:**
-Gruppelokale
+
+* Gruppelokale
 
 **Forberedelse:**
-* Ingen
+
 **Dagsorden:**
+
 * Arbejde videre på spring 1
+
 **Fremmøde:**
 
 *Mødt:*
