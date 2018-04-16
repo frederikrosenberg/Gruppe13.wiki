@@ -14,6 +14,38 @@
 
 **Resume:**
 
+# Onsdag
+
+**Lokation:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
+# Fredag
+
+**Lokation:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
 # Vejledermøde
 
 **Agenda:**
