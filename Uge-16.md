@@ -1,22 +1,25 @@
 # Mandag
 
 **Lokation:**
+Gruppelokale
 
 **Forberedelse:**
-
+* Ingen
 **Dagsorden:**
-
+* Arbejde videre på spring 1
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
 **Resume:**
-
+Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrealisering)
 # Onsdag
-
+* Møde klokken 10.00 
 **Lokation:**
+* Gruppelokale
 
 **Forberedelse:**
 
