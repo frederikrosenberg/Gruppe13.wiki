@@ -55,5 +55,13 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 # Vejledermøde
 
 **Agenda:**
+* Status
+* Domænemodel
+* Brugsmønstre 
+* Analysemodel
+* Interaktionsdiagrammer
+* Sprint Backlog
+* Product Backlog
+Alle filerne kan findes på følgende link: https://drive.google.com/open?id=1oxbPq_1WwCYqkBhy9jdvocWaDlgr4sZo
 
 **Resume:**
