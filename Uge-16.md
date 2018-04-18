@@ -42,7 +42,7 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 
 **Lokation:**
 * Gruppelokale
-* * Møde klokken 10.00
+* Møde klokken 10.00
 
 **Forberedelse:**
 
