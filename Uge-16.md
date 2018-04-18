@@ -20,7 +20,8 @@
 **Resume:**
 Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrealisering)
 # Onsdag
-* Møde klokken 10.00 
+* Møde klokken 10.00
+ 
 **Lokation:**
 * Gruppelokale
 
