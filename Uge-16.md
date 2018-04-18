@@ -37,7 +37,7 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 
 **Resume:**
 * Arbejdet med interaktionsdiagrammer 
-* Opdateret Analyseklassediagram
+* Opdateret Analysemodel
 
 # Fredag
 
