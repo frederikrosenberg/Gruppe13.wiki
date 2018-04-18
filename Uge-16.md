@@ -36,7 +36,8 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 *Fraværende:*
 
 **Resume:**
-* Arbejdet med interaktionsdiagrammer (Færdiggjort - Mangler godkendelse fra Lone)
+* Arbejdet med interaktionsdiagrammer 
+* Opdateret Analyseklassediagram
 
 # Fredag
 
