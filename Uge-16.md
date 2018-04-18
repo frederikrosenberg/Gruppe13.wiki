@@ -31,18 +31,23 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
 **Resume:**
+* Arbejdet med interaktionsdiagrammer (Færdiggjort - Mangler godkendelse fra Lone)
 
 # Fredag
 
 **Lokation:**
+* Gruppelokale
+* Klokken 10
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Vejledermøde
 
 **Fremmøde:**
 
