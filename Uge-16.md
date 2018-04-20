@@ -74,3 +74,7 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 * Alle filerne kan findes på følgende link: https://drive.google.com/open?id=1oxbPq_1WwCYqkBhy9jdvocWaDlgr4sZo
 
 **Resume:**
+* Feedback på inceptionsdokument, med skriftlig feedback på mandag
+* Gennemgang af domænemodel
+* Gennemgang af analysemodel, hvor der blev snakket om at dele sikkerhed og logik op i to forskellige diagrammer.
+* Lone sender noget fra en bog omkring sikkerhed (permission)
