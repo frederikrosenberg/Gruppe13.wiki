@@ -68,6 +68,7 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 * Interaktionsdiagrammer
 * Sprint Backlog
 * Product Backlog
+* Til næste gang
 * Alle filerne kan findes på følgende link: https://drive.google.com/open?id=1oxbPq_1WwCYqkBhy9jdvocWaDlgr4sZo
 
 **Resume:**
