@@ -43,20 +43,22 @@ Arbejdet på domænemodel, analysemodel samt sekvensdiagrammer (Brugsmønsterrea
 
 **Lokation:**
 * Gruppelokale
-* Møde klokken 10.00
+* Møde klokken 10.15
 
 **Forberedelse:**
-
 **Dagsorden:**
 * Vejledermøde
 
 **Fremmøde:**
 
 *Mødt:*
-
+* Alle
 *Fraværende:*
 
 **Resume:**
+* Fået feedback på inceptionsdokument (Små rettelser)
+* Gennemgået interaktionsdiagrammer, domænemodel og analysemodel
+* Påbegyndt rettelser i diagrammer
 
 # Vejledermøde
 
