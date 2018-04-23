@@ -1,14 +1,18 @@
 # Mandag
 
 **Lokation:**
+* Gruppelokale
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Rette interaktionsdiagrammer
+* Rette analysemodel
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
