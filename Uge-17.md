@@ -2,6 +2,7 @@
 
 **Lokation:**
 * Gruppelokale
+* Klokken 12.00 
 
 **Forberedelse:**
 
