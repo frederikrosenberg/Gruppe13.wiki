@@ -32,18 +32,24 @@
 
 **Dagsorden:**
 * Vejledermøde
+* Interaktionsdiagrm
+* Analysediagram
+* Starte på designdiagram
 
 **Fremmøde:**
 
-*Mødt:*
-
-*Fraværende:*
+*Mødt:* Alle
 
 **Resume:**
+* Holdt vejledermøde
+* Færdiggjort analysediagram, interaktionsdiagrammer
+* Startet på designklassediagram
 
 # Torsdag
 
 **Lokation:**
+* Ø5-615B-2
+* Klokken 10
 
 **Forberedelse:**
 
