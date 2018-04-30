@@ -58,10 +58,13 @@
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
 **Resume:**
+* Færdiggjort designklassediagram
+* Påbegyndt implementering
 
 # Vejledermøde
 
