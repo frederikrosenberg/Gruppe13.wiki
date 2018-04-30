@@ -18,6 +18,28 @@
 
 **Resume:**
 
+# Tirsdag
+
+**Lokation:**
+* Gruppelokale
+* Klokken 14.00
+
+**Forberedelse:**
+
+**Dagsorden:**
+* Rettet fejl og mangler
+* Implementeret dummy-data
+* Eventuelt teste
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
+
 # Torsdag
 
 **Lokation:**
