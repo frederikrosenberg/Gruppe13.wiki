@@ -17,6 +17,8 @@
 *Fraværende:*
 
 **Resume:**
+* Implementeret en stor del af centrale dele i systemet
+* Oprettet "dispositioner" for dele af rapporten
 
 # Tirsdag
 
@@ -34,6 +36,7 @@
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
