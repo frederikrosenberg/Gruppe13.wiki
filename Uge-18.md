@@ -12,9 +12,10 @@
 **Fremmøde:**
 
 *Mødt:*
-* Alle
+* Frederik, Kasper, Lars, Sebastian, Mikkel
 
 *Fraværende:*
+* Andreas
 
 **Resume:**
 * Implementeret en stor del af centrale dele i systemet
