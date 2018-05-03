@@ -41,7 +41,8 @@
 *Fraværende:*
 
 **Resume:**
-
+* Rettet GUI 
+* Implementeret dummy-data
 
 # Torsdag
 
@@ -52,14 +53,21 @@ Klokken 10.00
 **Forberedelse:**
 
 **Dagsorden:**
+* Forberede præsentation
+* Rette småting GUI
+* Skrive rapport
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
 **Resume:**
+* Rettet småting i GUI
+* Lavet præsentation af projekt
+* Skrevet rapport
 
 # Vejledermøde
 
