@@ -15,7 +15,7 @@
 * Frederik, Kasper, Lars, Sebastian, Mikkel
 
 *Fraværende:*
-* Andreas
+* Andreas (Syg)
 
 **Resume:**
 * Implementeret en stor del af centrale dele i systemet
