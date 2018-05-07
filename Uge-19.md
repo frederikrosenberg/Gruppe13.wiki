@@ -19,6 +19,8 @@
 *Fraværende:*
 
 **Resume:**
+* Gennemgået ovenstående. 
+* Planlagt sprint 2, samt estimering af tid. 
 
 # Onsdag
 
