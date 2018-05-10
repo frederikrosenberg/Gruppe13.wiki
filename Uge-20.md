@@ -21,5 +21,6 @@
 * Analyse
 * Redaktionelt (kan alle stå på som ansvar for det hele)
 * B Oversigt over projektets kildekode (Hvad skal der stå her?)
+* Åben og luk?
 
 **Resume:**
