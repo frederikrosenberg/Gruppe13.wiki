@@ -1,0 +1,22 @@
+# Mandag
+
+**Lokation:**
+
+**Forberedelse:**
+
+**Dagsorden:**
+
+**Fremmøde:**
+
+*Mødt:*
+
+*Fraværende:*
+
+**Resume:**
+
+# Vejledermøde
+
+**Agenda:**
+* Hvad skal der med i porjektforløb (github, scrum, up, LaTeX)?
+
+**Resume:**
