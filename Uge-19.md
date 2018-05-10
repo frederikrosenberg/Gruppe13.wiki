@@ -22,17 +22,25 @@
 * Gennemgået ovenstående. 
 * Planlagt sprint 2, samt estimering af tid. 
 
-# Onsdag
+# Torsdag
 
 **Lokation:**
+* Lokale: Ø4-615a-2
+* Klokken 10.00
 
 **Forberedelse:**
+* Ingen
 
 **Dagsorden:**
+* Rapport gennemgang (Blive enige om hvad der skal med) 
+* Læg plan ud fra gennemgangen af rapport
+* Starte sprint: Udforme brugsmønster 
+* Aktør beskrivelser
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
@@ -40,6 +48,8 @@
 
 
 # Vejledermøde
+
+* Intet vejledermøde i uge 19. 
 
 **Agenda:**
 
