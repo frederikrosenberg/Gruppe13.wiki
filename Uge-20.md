@@ -18,5 +18,6 @@
 
 **Agenda:**
 * Hvad skal der med i porjektforløb (github, scrum, up, LaTeX)?
+* Analyse
 
 **Resume:**
