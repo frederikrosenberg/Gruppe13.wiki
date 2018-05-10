@@ -19,6 +19,6 @@
 **Agenda:**
 * Hvad skal der med i porjektforløb (github, scrum, up, LaTeX)?
 * Analyse
-* Redaktionelt
+* Redaktionelt (kan alle stå på som ansvar for det hele)
 
 **Resume:**
