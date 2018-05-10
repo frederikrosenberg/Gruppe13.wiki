@@ -45,6 +45,9 @@
 *Fraværende:*
 
 **Resume:**
+* Fået udarbejdet en fælles vision for indholdet af rapporten
+* Udarbejdet en overordnet plan for rapporten
+* Lavet brugsmønster samt beskrivelse for logging
 
 
 # Vejledermøde
