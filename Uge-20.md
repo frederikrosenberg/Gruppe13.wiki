@@ -19,6 +19,9 @@
 *Fraværende:*
 
 **Resume:**
+* Rettet brugsmønster samt klassediagram for sprint 1 
+* Lavet brugsmønsterrealisering for logging
+* Researchet logging i forbindelse med brugsmænsterrealiseringen
 
 # Onsdag
 
