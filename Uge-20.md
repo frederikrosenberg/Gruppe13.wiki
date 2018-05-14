@@ -1,14 +1,20 @@
 # Mandag
 
 **Lokation:**
+* Ø5-615a-2
 
 **Forberedelse:**
+* Skrive rapport i det omfang det er muligt
 
 **Dagsorden:**
+* Research logging 
+* Brugsmønsterrealisering 
+* Opdatering af brugsmønster og klassediagram 
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
