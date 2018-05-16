@@ -83,6 +83,7 @@
 # Vejledermøde
 
 **Agenda:**
+* Status
 * Hvad skal der med i projektforløb (github, scrum, up, LaTeX)?
 * Analyse
 * Redaktionelt (kan alle stå på som ansvar for det hele)
