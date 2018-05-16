@@ -56,7 +56,8 @@
 
 **Lokation:**
 
-**Forberedelse:**
+**Forberedelse:** 
+* Læse op på normalization (Normal form)
 
 **Dagsorden:**
 
