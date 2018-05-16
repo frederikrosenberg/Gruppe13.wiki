@@ -47,6 +47,10 @@
 *Fraværende:*
 
 **Resume:**
+* E/R diagram blev udarbejdet 
+* Relationelle modeller blev udarbejdet
+* Skitse over GUI blevet lavet 
+* Designklasse diagram blev lavet 
 
 # Torsdag
 
