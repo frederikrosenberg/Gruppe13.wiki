@@ -84,12 +84,12 @@
 
 **Agenda:**
 * Status
-* Hvad skal der med i projektforløb (github, scrum, up, LaTeX)?
-* Analyse
-* Redaktionelt (kan alle stå på som ansvar for det hele)
-* B Oversigt over projektets kildekode (Hvad skal der stå her?)
-* Åben og luk?
-* Hvordan laves et brugsmønster over logging i forhold til at det sker automatisk
+* Hvad skal der med i projektforløb i rapporten (github, scrum, up, LaTeX)?
+* Redaktionelt (kan alle stå på som ansvar for det hele?)
+* Punkt B Oversigt over projektets kildekode i rapporten (Hvad skal der stå her?)
 * Skal det være postgre sql der skal bruges? Eller må der godt bruges andet som f.eks. SQLite?
+* Åben og luk
+* Gennemgå log brugsmønster
+* Hvad sker der til næste gang?
 
 **Resume:**
