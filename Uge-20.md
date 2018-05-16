@@ -89,5 +89,6 @@
 * B Oversigt over projektets kildekode (Hvad skal der stå her?)
 * Åben og luk?
 * Hvordan laves et brugsmønster over logging i forhold til at det sker automatisk
+* Skal det være postgre sql der skal bruges? Eller må der godt bruges andet som f.eks. SQLite?
 
 **Resume:**
