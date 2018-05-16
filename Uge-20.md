@@ -26,14 +26,23 @@
 # Onsdag
 
 **Lokation:**
+* Ø5-615a-2
+* Klokken 10.00
 
 **Forberedelse:**
 
+
 **Dagsorden:**
+* E/R Diagram 
+* Relationel model
+* Skitse over GUI (Logging) 
+* Designklassediagram
+* Indkald til vejledermøde
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
