@@ -55,15 +55,23 @@
 # Torsdag
 
 **Lokation:**
+* Gruppelokale i bygning 44
+* Klokken 10.00 
 
 **Forberedelse:** 
 * Læse op på normalization (Normal form)
 
 **Dagsorden:**
+* Relationel model
+* GUI layout 
+* Implementation af logging 
+* GUI arkitektur
+
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
