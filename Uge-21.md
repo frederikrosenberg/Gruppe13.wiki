@@ -54,6 +54,7 @@
 **Forberedelse:**
 
 **Dagsorden:**
+* Vejledermøde d. 24.05 klokken 12.30 
 
 **Fremmøde:**
 
