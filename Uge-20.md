@@ -80,16 +80,21 @@
 # Fredag
 
 **Lokation:**
+* Ø5-615a-2
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Seminar/forelæsning eksamen
+* Vejledermøde 
 
 **Fremmøde:**
 
 *Mødt:*
+* Andreas, Frederik, Lars, Kasper, Mikkel
 
 *Fraværende:*
+* Sebastian
 
 **Resume:**
 
