@@ -15,4 +15,5 @@ Der sker ikke nogen direkte afslutning af en sag i det udleverede materiale, da 
 I opfølgningsfasen bliver der løbende fulgt op på om den aftalte/leverede indsats er fyldestgørende for den individuelle borger. Ligeledes bliver det vurderet om det rent økonomisk set kan betale sig. 
 * Der bliver derfor nogle fokus punkter, som er med til at afgøre om hvorvidt en sag skal lukkes eller revurderes. 
 Det er derfor svært i vores tilfælde at afgrænse en lukning til noget helt konkret. 
-Et forslag ville være at vi blot valgte at lave nogle punkter i en sagsopfølgning som gav mulighederne for at lave handleplanen om, og ellers at lukke den grundet en økonomisk usikkerhed. 
+Et forslag ville være at vi blot valgte at lave nogle punkter i en sagsopfølgning som gav mulighederne for at lave handleplanen om, og ellers at lukke den grundet en økonomisk usikkerhed.
+* Et andet punkt under sagsopfølgning lyder på at målene for indsatsen er nået, og der derfor ikke længere er behov for hjælp fra det offentlige. - Derfor ville det også være en mulighed på den måde at afslutte en sag.  
