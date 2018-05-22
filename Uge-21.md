@@ -19,7 +19,8 @@
 
 **Lokation:**
 * Gruppelokale bygning 44
-* Klokken 10.00 
+* Klokken 10.00
+ 
 **Forberedelse:**
 * Lave det aftalte (Fra fredagen i uge 20)
 
