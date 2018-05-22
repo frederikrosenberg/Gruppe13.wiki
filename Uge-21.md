@@ -18,14 +18,20 @@
 # Tirsdag
 
 **Lokation:**
-
+* Gruppelokale bygning 44
+* Klokken 10.00 
 **Forberedelse:**
+* Lave det aftalte (Fra fredagen i uge 20)
 
 **Dagsorden:**
+* Implementering færdiggøres
+* Gennemgå kravbeskrivelse
+* Gennemgå sagsafslutning
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
