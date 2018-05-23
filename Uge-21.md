@@ -37,18 +37,27 @@
 *Fraværende:*
 
 **Resume:**
+* Implementeringen ikke færdiggjort (fortsættes næste gang)
+* Kravbeskrivelsen kigget igennem (rettes til i rapportskrivningsfasen)
+* Sagsafslutning godkendt og klar til implementering
 
 # Onsdag
 
 **Lokation:**
+* Gruppelokale bygning 44
+* klokken 10.00 
 
 **Forberedelse:**
 
 **Dagsorden:**
+* Færdiggør: GUI, Business, Persistence
+* Opdater diagrammer
+* Opdater backlog
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
