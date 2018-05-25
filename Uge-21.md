@@ -66,15 +66,18 @@
 # Torsdag
 
 **Lokation:**
+* Arbejde hjemmefra
 
 **Forberedelse:**
 
 **Dagsorden:**
-* Vejledermøde d. 24.05 klokken 12.30 
+* Vejledermøde d. 24.05 klokken 12.30 (Udskudt til fredag)
+* Uddelt rapport-ansvar
 
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
@@ -83,6 +86,8 @@
 # Fredag
 
 **Lokation:**
+* Ø5-616a-2
+* Klokken 10.30
 
 **Forberedelse:**
 
@@ -91,6 +96,7 @@
 **Fremmøde:**
 
 *Mødt:*
+* Alle
 
 *Fraværende:*
 
